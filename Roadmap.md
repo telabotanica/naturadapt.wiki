@@ -6,8 +6,8 @@
 Pour la version finale les besoins sont :  
 
 **Recherche** (besoin +++)
-* Un moteur de recherche global  - affichage site , recherche en fonction des paramètres users (si user logué alors  affiche egalement les infos issues de groupes privés dont il est membre)
-* Un moteur de recherche par groupe - affichage au niveau du groupe et paramétré pour uniquement  cherché dans le groupe
+* Un moteur de recherche global (Elastic search) - affichage site , recherche en fonction des paramètres users (si user logué alors  affiche egalement les infos issues de groupes privés dont il est membre)
+* Un moteur de recherche par groupe - affichage au niveau du groupe et paramétré pour uniquement  chercher dans le groupe
 * Un moteur de recherche par applications dans les groupes (existants, à voire si nécessaire d'améliorer)
 
 **Admin site** (besoin +++)
