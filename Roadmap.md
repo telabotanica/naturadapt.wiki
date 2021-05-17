@@ -14,6 +14,8 @@ Pour la version finale les besoins sont :
 * Edition menus (nav et footer)
 * Gestion des admin communauté
 
++ [228](https://github.com/telabotanica/naturadapt/issues/228)
+
 **Traduction** (obligatoire)
 * Traduire en EN
 * Afficher un message d'information (home, pop up ?) qui se déploit si l'internaute n'est pas en Fr (comment ?) et l'invitant à utiliser une extension navigateur de traduction 
