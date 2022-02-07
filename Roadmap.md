@@ -12,9 +12,11 @@ Pour la version finale les besoins sont :
 
 **Admin site** (besoin +++)
 * Création d'un rôle admin qui pourra faire : 
-* Edition home
+* Edition home +++
 * Edition menus (nav et footer)
 * Gestion des admin communauté
+
+Ou alors tout simplement affilier l'édition au rôle admin communauté
 
 Plus [228](https://github.com/telabotanica/naturadapt/issues/228)
 
